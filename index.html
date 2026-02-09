@@ -1,161 +1,351 @@
 <!DOCTYPE html>
 <html lang="es">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Andrés Mahindo - Portafolio</title>
-        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
-        <link rel="stylesheet" href="css/style.css">
-        <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
-    </head>
-    
-    <body>
-        <header>
-            <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top">
-                <div class="container-fluid px-4">
-                    <a class="navbar-brand fw-bold" href="index.html">
-                        <img src="assets/logo.png" alt="logo">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Andrés Mahindo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top">
+            <div class="container-fluid px-4">
+                <a class="navbar-brand fw-bold" href="index.html">
+                    <img src="assets/logo.png" alt="logo">
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto text-center text-lg-start">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#sobre-mi">Sobre mí</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#experiencia">Experiencia</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#proyectos">Proyectos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#articulos">Artículos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#testimonios">Testimonios</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contacto">Contacto</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section id="hero" class="hero">
+            <div class="container h-100 d-flex align-items-center justify-content-center ">
+                <div class="hero-content text-center">
+                    <h1 class="hero-title display-2 fw-semibold">Andrés Mahindo</h1>
+                    <p class="hero-subtitle fs-4 text-dark mb-4">Desarrollador Web</p>
+                    <a href="#sobre-mi" class="btn btn-primary mt-4">Ver más</a>
+                    <div class="hero-social-links mt-5">
+                        <a href="https://github.com/amahcan562-ies" class="devicon-github-original colored"></a>
+                        <a href="https://www.linkedin.com/in/andr%C3%A9s-mahindo-34a59a2b2/" class="devicon-linkedin-plain colored"></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="sobre-mi">
+            <div class="container py-5">
+                <div class="text-center">
+                    <h2 class="display-4 fw-semibold mb-4">Sobre mí</h2>
+                    <img src="assets/foto.jpg" alt="Andrés Mahindo" class="rounded-circle mb-4" style="width: 300px; height: 300px; object-fit: cover;">
+                    <p class="lead">Apasionado en el mundo de la tecnología, con especial interes en la programación, el diseño y la optimización de entornos digitales
+                    <br>
+                    Disfruto trabajando en proyectos prácticos donde puedo aplicar mis conocimientos en HTML, CSS, JavaScript y Python, así como aprender nuevas tecnologías.
+                    </p>
+                    <h3 class="fs-3 fw-semibold mt-5 mb-3">Habilidades</h3>
+                    <div class="d-flex justify-content-center flex-wrap gap-3 mt-4">
+                        <span class="badge bg-light text-dark fs-6 px-3 py-2">
+                            <i class="devicon-html5-plain colored"></i>
+                        </span>
+                        <span class="badge bg-light text-dark fs-6 px-3 py-2">
+                            <i class="devicon-css3-plain colored"></i>
+                        </span>
+                        <span class="badge bg-light text-dark fs-6 px-3 py-2">
+                            <i class="devicon-javascript-plain colored"></i>
+                        </span>
+                        <span class="badge bg-light text-dark fs-6 px-3 py-2">
+                            <i class="devicon-python-plain colored"></i>
+                        </span>
+                        <span class="badge bg-light text-dark fs-6 px-3 py-2">
+                            <i class="devicon-bootstrap-plain colored"></i>
+                        </span>
+                        <span class="badge bg-light text-dark fs-6 px-3 py-2">
+                            <i class="devicon-git-plain colored"></i>
+                        </span>
+                        <span class="badge bg-light text-dark fs-6 px-3 py-2">
+                            <i class="devicon-django-plain colored"></i>
+                        </span>
+                        <span class="badge bg-light text-dark fs-6 px-3 py-2">
+                            <i class="devicon-flask-plain colored"></i>
+                        </span>
+                        <span class="badge bg-light text-dark fs-6 px-3 py-2">
+                            <i class="devicon-docker-plain colored"></i>
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </section>           
+        <section id="experiencia">
+            <div class="container py-5">
+                <h2 class="text-center display-4 fw-semibold mb-5">Experiencia</h2>
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="card h-100 text-center p-4">
+                            <div class="card-icon mb-3">
+                                <i class="bi bi-tools" style="font-size: 3rem;"></i>
+                            </div>
+                            <h3 class="card-title fs-5 fw-semibold mb-3">Formación en Centros de Trabajo</h3>
+                            <p class="card-text text-secondary mb-2">PC King (Jerez de la Fra.)</p>
+                            <p class="card-text text-secondary mb-2">Febrero 2023 - Junio 2023</p>
+                            <div class="d-flex justify-content-center flex-wrap gap-2 mt-3">
+                                <span class="badge bg-primary">Montaje & Mantenimiento</span>
+                                <span class="badge bg-primary">Instalación de SO</span>
+                                <span class="badge bg-primary">Diagnóstico & Reparación</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card h-100 text-center p-4">
+                            <div class="card-icon mb-3">
+                                <i class="bi bi-laptop" style="font-size: 3rem;"></i>
+                            </div>
+                            <h3 class="card-title fs-5 fw-semibold mb-3">Técnico Informático</h3>
+                            <p class="card-text text-secondary mb-2">Banque Transatlantique Belgium (Bruselas)</p>
+                            <p class="card-text text-secondary mb-2">Julio 2024 - Septiembre 2024</p>
+                            <div class="d-flex justify-content-center flex-wrap gap-2 mt-3">
+                                <span class="badge bg-primary">Actualización a Windows 11</span>
+                                <span class="badge bg-primary">Soporte técnico</span>
+                                <span class="badge bg-primary">Instalación de Software</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card h-100 text-center p-4">
+                            <div class="card-icon mb-3">
+                                <i class="bi bi-people" style="font-size: 3rem;"></i>
+                            </div>
+                            <h3 class="card-title fs-5 fw-semibold mb-3">Monitor de campamento</h3>
+                            <p class="card-text text-secondary mb-2">The Fresh Air Fund (Fishkill, NY)</p>
+                            <p class="card-text text-secondary mb-2">Junio 2025 - Agosto 2025</p>
+                            <div class="d-flex justify-content-center flex-wrap gap-2 mt-3">
+                                <span class="badge bg-primary">Enseñanza de informática</span>
+                                <span class="badge bg-primary">Habilidades sociales</span>
+                                <span class="badge bg-primary">Fomento de creatividad</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="proyectos">
+            <div class="container py-5">
+                <h2 class="text-center display-4 fw-semibold mb-5">Proyectos</h2>
+                <div class="row g-4">
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card h-100">
+                            <img src="assets/proyectos/proyecto1.jpg" alt="Proyecto 1" class="card-img-top">
+                            <div class="card-body">
+                                <h5 class="card-title fw-bold">Sistema de Gestión Web</h5>
+                                <div class="d-flex gap-2 mt-3">
+                                    <a href="https://github.com/amahcan562-ies" target="_blank" class="btn btn-outline-dark btn-sm">
+                                        <i class="devicon-github-original colored"></i>Código
+                                    </a>
+                                    <a href="https://github.com/amahcan562-ies" target="_blank" class="btn btn-primary btn-sm">
+                                        <i class="bi bi-file-earmark-fill"></i>Documentacion
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card h-100">
+                            <img src="assets/proyectos/proyecto2.jpeg" alt="Proyecto 2" class="card-img-top">
+                            <div class="card-body">
+                                <h5 class="card-title fw-bold">API RESTful con Django</h5>
+                                <div class="d-flex gap-2 mt-3">
+                                    <a href="https://github.com/amahcan562-ies" target="_blank" class="btn btn-outline-dark btn-sm">
+                                        <i class="devicon-github-original colored"></i>Código
+                                    </a>
+                                    <a href="https://github.com/amahcan562-ies" target="_blank" class="btn btn-primary btn-sm">
+                                        <i class="bi bi-file-earmark-fill"></i>Documentación
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <div class="card h-100">
+                            <img src="assets/proyectos/proyecto3.jpeg" alt="Proyecto 3" class="card-img-top">
+                            <div class="card-body">                                
+                                <h5 class="card-title fw-bold">Dashboard Interactivo</h5>
+                                <div class="d-flex gap-2 mt-3">
+                                    <a href="https://github.com/amahcan562-ies" target="_blank" class="btn btn-outline-dark btn-sm">
+                                        <i class="devicon-github-original colored"></i>Código
+                                    </a>
+                                    <a href="https://github.com/amahcan562-ies" target="_blank" class="btn btn-primary btn-sm">
+                                        <i class="bi bi-file-earmark-fill"></i>Documentación
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="articulos">
+            <div class="container py-5">
+                <h2 class="text-center display-4 fw-semibold mb-5">Artículos</h2>
+                <div class="row justify-content-center">
+                    <div class="col-12 col-lg-8">
+                        <div class="card">
+                            <div class="card-header bg-light">
+                                <h5 class="mb-0 fw-semibold">Más recientes</h5>
+                            </div>
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item">
+                                    <a href="https://pypi.org" target="_blank" class="text-decoration-none text-dark">El decorador @property en Python - cómo usarlo, ventajas y sintaxis</a>
+                                </li>
+                                <li class="list-group-item">
+                                    <a href="https://docs.python.org" target="_blank" class="text-decoration-none text-dark">Python tutorial ciclos while - while True ejemplos de sintaxis y ciclos infinitos</a>
+                                </li>
+                                <li class="list-group-item">
+                                    <a href="https://realpython.com" target="_blank" class="text-decoration-none text-dark">Python leer archivo JSON - Cómo cargar JSON desde un archivo y procesar dumps</a>
+                                </li>
+                                <li class="list-group-item">
+                                    <a href="https://python.org" target="_blank" class="text-decoration-none text-dark">Python cómo escribir en un archivo - abrir, leer, escribir y otras funciones de archivos explicadas</a>
+                                </li>
+                                <li class="list-group-item">
+                                    <a href="https://www.python.org/dev/peps/" target="_blank" class="text-decoration-none text-dark">¿Para qué se usa Python? 10+ usos del lenguaje de programación Python</a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="text-center mt-4">
+                            <a href="https://blogs.imf-formacion.com/blog/tecnologia/tag/programacion/" class="btn btn-primary text-white btn-">
+                                Ver más artículos <i class="bi bi-arrow-right-circle-fill ms-2"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="testimonios">
+            <div class="container py-5">
+                <h2 class="text-center display-4 fw-semibold mb-3">Testimonios</h2>
+                <p class="text-center text-secondary mb-5">Estos son algunos testimonios de mis compañeros...</p>
+                <div class="row justify-content-center">
+                    <div class="col-12 col-lg-8">
+                        <div id="testimoniosCarousel" class="carousel slide" data-bs-ride="true" data-bs-interval="5000">
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <div class="text-center p-5">
+                                        <img src="assets/testimonios/Testimonio1.png" alt="Testimonio 1" class="rounded-circle mb-4">
+                                        <p class="testimonial-text mb-4">Andrés ha sido una gran ayuda durante mi aprendizaje. Su paciencia y conocimiento hacen que sea fácil entender temas difíciles de programación.</p>
+                                        <h5 class="fw-bold mb-1">Lali Changanni</h5>
+                                        <p class="text-secondary">CEO de Club Kachori Tech</p>
+                                    </div>
+                                </div>
+                                <div class="carousel-item">
+                                    <div class="text-center p-5">
+                                        <img src="assets/testimonios/Testimonio2.png" alt="Testimonio 2" class="rounded-circle mb-4">
+                                        <p class="testimonial-text mb-4">Excelente compañero de equipo, siempre dispuesto a ayudar y compartir conocimientos. Su dedicación y pasión por la programación son inspiradoras.</p>
+                                        <h5 class="fw-bold mb-1">María Peña</h5>
+                                        <p class="text-secondary">Estudiante de DAW</p>
+                                    </div>
+                                </div>
+                                <div class="carousel-item">
+                                    <div class="text-center p-5">
+                                        <img src="assets/testimonios/Testimonio3.png" alt="Testimonio 3" class="rounded-circle mb-4">
+                                        <p class="testimonial-text mb-4">Trabajar en proyectos con él ha sido una gran experiencia. Tiene una habilidad increíble para resolver problemas y siempre mantiene una actitud positiva.</p>
+                                        <h5 class="fw-bold mb-1">Tom Brady</h5>
+                                        <p class="text-secondary">Estudiante de DAM</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <button class="carousel-control-prev" type="button" data-bs-target="#testimoniosCarousel" data-bs-slide="prev">
+                                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Anterior</span>
+                            </button>
+                            <button class="carousel-control-next" type="button" data-bs-target="#testimoniosCarousel" data-bs-slide="next">
+                                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Siguiente</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="contacto">
+            <div class="container py-5">
+                <h2 class="text-center display-4 fw-semibold mb-3">Contacto</h2>
+                <p class="text-center text-secondary mb-5">¿Tienes algún proyecto en mente? ¡Hablemos!</p>
+                <div class="row justify-content-center">
+                    <div class="col-12 col-lg-6">
+                        <form action="mailto:amahcan562@g.educaand.es" method="post" enctype="text/plain" class="contact-form">
+                            <div class="mb-4">
+                                <label for="nombre" class="form-label fw-semibold">Nombre</label>
+                                <input type="text" class="form-control" id="nombre" name="nombre" placeholder="Tu nombre" required>
+                            </div>
+                            <div class="mb-4">
+                                <label for="email" class="form-label fw-semibold">Email</label>
+                                <input type="email" class="form-control" id="email" name="email" placeholder="tu@email.com" required>
+                            </div>
+                            <div class="mb-4">
+                                <label for="asunto" class="form-label fw-semibold">Asunto</label>
+                                <input type="text" class="form-control" id="asunto" name="asunto" placeholder="Asunto del mensaje" required>
+                            </div>
+                            <div class="mb-4">
+                                <label for="mensaje" class="form-label fw-semibold">Mensaje</label>
+                                <textarea class="form-control" id="mensaje" name="mensaje" rows="5" placeholder="Escribe tu mensaje aquí..." required></textarea>
+                            </div>
+                            <div class="text-center">
+                                <button type="submit" class="btn btn-primary btn-lg px-5">
+                                    <i class="bi bi-send-fill me-2"></i>Enviar mensaje
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="container py-4">
+            <div class="row align-items-center">
+                <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                    <p class="mb-0 text-secondary">2026 Andrés Mahindo - DAW</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <a href="https://github.com/amahcan562-ies" target="_blank" class="footer-icon me-3">
+                        <i class="devicon-github-original colored"></i>
                     </a>
-
-                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-                        <span class="navbar-toggler-icon"></span>
-                    </button>
-
-                    <div class="collapse navbar-collapse" id="navbarNav">
-                        <ul class="navbar-nav ms-auto">
-                            <li class="nav-item">
-                                <a class="nav-link" href="index.html">Inicio</a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link" href="#sobre-mi">Sobre mí</a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link" href="#experiencia">Experiencia</a>
-                            </li>
-                            <li class="nav-item">
-                                <a class="nav-link" href="#proyectos">Proyectos</a>
-                            </li>
-                        </ul>
-                    </div>
+                    <a href="https://www.linkedin.com/in/andr%C3%A9s-mahindo-34a59a2b2/" target="_blank" class="footer-icon me-3">
+                        <i class="devicon-linkedin-plain"></i>
+                    </a>
                 </div>
-            </nav>
-        </header>
-        <main>
-            <section id="hero" class="hero">
-                <div class="container h-100 d-flex align-items-center justify-content-center ">
-                    <div class="hero-content text-center">
-                        <h1 class="hero-title display-2 fw-semibold">Andrés Mahindo</h1>
-                        <p class="hero-subtitle fs-4 text-secondary mb-4">Desarrollador Web</p>
-                        <a href="#sobre-mi" class="btn btn-primary mt-4">Ver más</a>
-                        <div class="hero-social-links mt-5">
-                            <a href="" class="devicon-github-original colored"></a>
-                            <a href="https://www.linkedin.com/in/andr%C3%A9s-mahindo-34a59a2b2/" class="devicon-linkedin-plain colored"></a>
-                        </div>
-                    </div>
-                </div>
-            </section>
-            <section id="sobre-mi">
-                <div class="container py-5">
-                    <div class="text-center">
-                        <h2 class="display-4 fw-semibold mb-4">Sobre mí</h2>
-                        <img src="assets/foto.jpg" alt="Andrés Mahindo" class="rounded-circle mb-4" style="width: 300px; height: 300px; object-fit: cover;">
-                        <p class="lead">Apasionado en el mundo de la tecnología, con especial interes en la programación, el diseño y la optimización de entornos digitales
-                        <br>
-                        Disfruto trabajando en proyectos prácticos donde puedo aplicar mis conocimientos en HTML, CSS, JavaScript y Python, así como aprender nuevas tecnologías.
-                        </p>
-                        <h3 class="fs-3 fw-semibold mt-5 mb-3">Habilidades</h3>
-                        <div class="d-flex justify-content-center flex-wrap gap-3 mt-4">
-                            <span class="badge bg-light text-dark fs-6 px-3 py-2">
-                                <i class="devicon-html5-plain colored"></i>
-                            </span>
-                            <span class="badge bg-light text-dark fs-6 px-3 py-2">
-                                <i class="devicon-css3-plain colored"></i>
-                            </span>
-                            <span class="badge bg-light text-dark fs-6 px-3 py-2">
-                                <i class="devicon-javascript-plain colored"></i>
-                            </span>
-                            <span class="badge bg-light text-dark fs-6 px-3 py-2">
-                                <i class="devicon-python-plain colored"></i>
-                            </span>
-                            <span class="badge bg-light text-dark fs-6 px-3 py-2">
-                                <i class="devicon-bootstrap-plain colored"></i>
-                            </span>
-                            <span class="badge bg-light text-dark fs-6 px-3 py-2">
-                                <i class="devicon-git-plain colored"></i>
-                            </span>
-                            <span class="badge bg-light text-dark fs-6 px-3 py-2">
-                                <i class="devicon-django-plain colored"></i>
-                            </span>
-                            <span class="badge bg-light text-dark fs-6 px-3 py-2">
-                                <i class="devicon-flask-plain colored"></i>
-                            </span>
-                            <span class="badge bg-light text-dark fs-6 px-3 py-2">
-                                <i class="devicon-docker-plain colored"></i>
-                            </span>
-                        </div>
-                    </div>
-                </div>
-            </section>           
-            <section id="experiencia">
-                <div class="container py-5">
-                    <h2 class="text-center display-4 fw-semibold mb-5">Experiencia</h2>
-                    <div class="row g-4">
-                        <div class="col-md-4">
-                            <div class="card h-100 text-center p-4">
-                                <div class="card-icon mb-3">
-                                    <i class="bi bi-tools" style="font-size: 3rem;"></i>
-                                </div>
-                                <h3 class="card-title">Formación en Centros de Trabajo</h3>
-                                <p class="card-text">PC King (Jerez de la Fra.)</p>
-                                <p class="card-text">Febrero 2023 - Junio 2023</p>
-                                <div class="d-flex justify-content-center flex-wrap gap-2 mt-3">
-                                    <span class="badge bg-primary">Montaje & Mantenimiento</span>
-                                    <span class="badge bg-primary">Instalación de SO</span>
-                                    <span class="badge bg-primary">Diagnóstico & Reparación</span>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-md-4">
-                            <div class="card h-100 text-center p-4">
-                                <div class="card-icon mb-3">
-                                    <i class="bi bi-laptop" style="font-size: 3rem;"></i>
-                                </div>
-                                <h3 class="card-title">Técnico Informático</h3>
-                                <p class="card-text">Banque Transatlantique Belgium (Bruselas)</p>
-                                <p class="card-text">Julio 2024 - Septiembre 2024</p>
-                                <div class="d-flex justify-content-center flex-wrap gap-2 mt-3">
-                                    <span class="badge bg-primary">Actualización a Windows 11</span>
-                                    <span class="badge bg-primary">Soporte técnico</span>
-                                    <span class="badge bg-primary">Instalación de Software</span>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="col-md-4">
-                            <div class="card h-100 text-center p-4">
-                                <div class="card-icon mb-3">
-                                    <i class="bi bi-people" style="font-size: 3rem;"></i>
-                                </div>
-                                <h3 class="card-title">Monitor de campamento</h3>
-                                <p class="card-text">The Fresh Air Fund (Fishkill, NY)</p>
-                                <p class="card-text">Junio 2025 - Agosto 2025</p>
-                                <div class="d-flex justify-content-center flex-wrap gap-2 mt-3">
-                                    <span class="badge bg-primary">Enseñanza de informática</span>
-                                    <span class="badge bg-primary">Habilidades sociales</span>
-                                    <span class="badge bg-primary">Fomento de creatividad</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-            <section id="proyectos">
-                <h2>Mis Proyectos</h2>
-            </section>
-        </main>
-        <footer>
-
-        </footer>
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-    </body>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
 </html>
